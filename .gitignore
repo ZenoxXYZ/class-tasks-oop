@@ -1,0 +1,45 @@
+# Java compiled files and archives
+*.class
+*.jar
+*.war
+*.ear
+
+# Build outputs and caches
+bin/
+out/
+build/
+target/
+.gradle/
+
+# Temporary files and logs
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+hs_err_pid*
+replay_pid*
+
+# Local IDE configuration
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.metadata/
+nbproject/private/
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local environment files and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
