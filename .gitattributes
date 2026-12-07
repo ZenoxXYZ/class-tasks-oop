@@ -1,0 +1,2 @@
+# Preserve the exact bytes and line endings of the Java exercises.
+Reference-Tasks/**/*.java -text
